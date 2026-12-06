@@ -1,0 +1,26 @@
+faq_id,question,answer
+F001,What are your working hours?,The hospital is open from 9 AM to 6 PM.
+F002,Where is the hospital located?,CarePlus is a fictional hospital used for this demonstration.
+F003,How can I book an appointment?,"Provide your name, preferred doctor, date and time."
+F004,Can I cancel my appointment?,Cancellation requests can be forwarded to reception.
+F005,Can I reschedule my appointment?,Rescheduling requests can be forwarded to reception.
+F006,Do you have a cardiologist?,"Yes, Dr. Priya specializes in cardiology."
+F007,Do you have a dermatologist?,"Yes, Dr. Rahul specializes in dermatology."
+F008,Do you have a pediatrician?,"Yes, Dr. Sneha specializes in pediatrics."
+F009,Do you have a neurologist?,"Yes, Dr. Anjali specializes in neurology."
+F010,Do you provide dental services?,"Yes, Dr. Kiran provides dental consultations."
+F011,Do you provide eye consultations?,"Yes, Dr. Meera specializes in ophthalmology."
+F012,Do you have an ENT specialist?,"Yes, Dr. Ravi specializes in ENT."
+F013,What is the general consultation fee?,General medicine consultation costs INR 500.
+F014,What is the cardiology consultation fee?,Cardiology consultation costs INR 1000.
+F015,What is the dermatology consultation fee?,Dermatology consultation costs INR 700.
+F016,Do you accept insurance?,Please contact reception for insurance verification.
+F017,What payment methods are accepted?,"The demo hospital accepts cash, cards and UPI."
+F018,Do you provide emergency services?,This demo receptionist does not handle emergencies. Contact emergency services.
+F019,Can I speak to a human?,Your request can be flagged for human assistance.
+F020,Do you support Telugu?,"Yes, the receptionist supports Telugu."
+F021,Do you support Hindi?,"Yes, the receptionist supports Hindi."
+F022,Do you support English?,"Yes, the receptionist supports English."
+F023,What documents should I bring?,Please bring identification and relevant previous medical records.
+F024,How early should I arrive?,Please arrive 15 minutes before your appointment.
+F025,Can the AI recommend medicines?,No. Please consult a qualified medical professional.

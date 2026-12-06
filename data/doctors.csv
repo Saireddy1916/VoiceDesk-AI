@@ -1,0 +1,11 @@
+doctor_id,doctor_name,specialization,consultation_fee,languages
+D001,Dr. Arjun,General Medicine,500,"English, Telugu"
+D002,Dr. Priya,Cardiology,1000,"English, Hindi"
+D003,Dr. Rahul,Dermatology,700,"English, Telugu"
+D004,Dr. Sneha,Pediatrics,600,"English, Hindi"
+D005,Dr. Vikram,Orthopedics,900,"English, Telugu"
+D006,Dr. Anjali,Neurology,1200,"English, Hindi"
+D007,Dr. Kiran,Dentistry,500,"English, Telugu"
+D008,Dr. Meera,Ophthalmology,700,"English, Hindi"
+D009,Dr. Ravi,ENT,600,"English, Telugu"
+D010,Dr. Kavya,General Medicine,500,"English, Hindi, Telugu"

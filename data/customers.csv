@@ -1,0 +1,21 @@
+customer_id,customer_name,phone,email,preferred_language
+C001,Demo Customer 1,DEMO-PHONE-001,customer1@example.com,English
+C002,Demo Customer 2,DEMO-PHONE-002,customer2@example.com,Telugu
+C003,Demo Customer 3,DEMO-PHONE-003,customer3@example.com,Hindi
+C004,Demo Customer 4,DEMO-PHONE-004,customer4@example.com,English
+C005,Demo Customer 5,DEMO-PHONE-005,customer5@example.com,Telugu
+C006,Demo Customer 6,DEMO-PHONE-006,customer6@example.com,Hindi
+C007,Demo Customer 7,DEMO-PHONE-007,customer7@example.com,English
+C008,Demo Customer 8,DEMO-PHONE-008,customer8@example.com,Telugu
+C009,Demo Customer 9,DEMO-PHONE-009,customer9@example.com,Hindi
+C010,Demo Customer 10,DEMO-PHONE-010,customer10@example.com,English
+C011,Demo Customer 11,DEMO-PHONE-011,customer11@example.com,Telugu
+C012,Demo Customer 12,DEMO-PHONE-012,customer12@example.com,Hindi
+C013,Demo Customer 13,DEMO-PHONE-013,customer13@example.com,English
+C014,Demo Customer 14,DEMO-PHONE-014,customer14@example.com,Telugu
+C015,Demo Customer 15,DEMO-PHONE-015,customer15@example.com,Hindi
+C016,Demo Customer 16,DEMO-PHONE-016,customer16@example.com,English
+C017,Demo Customer 17,DEMO-PHONE-017,customer17@example.com,Telugu
+C018,Demo Customer 18,DEMO-PHONE-018,customer18@example.com,Hindi
+C019,Demo Customer 19,DEMO-PHONE-019,customer19@example.com,English
+C020,Demo Customer 20,DEMO-PHONE-020,customer20@example.com,Telugu
